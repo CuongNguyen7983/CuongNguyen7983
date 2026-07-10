@@ -8,7 +8,7 @@
 -->
 
 <p align="center">
-  <img src="banner.jpg" alt="Profile Banner" width="100%" style="border-radius: 8px;" />
+  <img src="https://raw.githubusercontent.com/CuongNguyen7983/CuongNguyen7983/main/banner.jpg" alt="Profile Banner" width="100%" style="border-radius: 8px;" />
 </p>
 
 <h1 align="center">Hi there, I'm Cuong Nguyen 👋</h1>
@@ -102,8 +102,13 @@ I am a passionate software developer who loves building robust applications and 
 
 ### 📈 Contribution Activity
 
+<!-- 
 <p align="center">
   <img src="https://raw.githubusercontent.com/CuongNguyen7983/CuongNguyen7983/main/github-contribution-grid-snake.svg" alt="GitHub Contribution Snake" width="100%" />
+</p>
+-->
+<p align="center">
+  <i>(Hoạt ảnh đóng góp sẽ hiển thị tại đây sau khi bạn kích hoạt GitHub Action bên dưới)</i>
 </p>
 
 *Note: You can easily automate the generation of the animation above using the **[GitHub Contribution Graph Snake Action](https://github.com/Platane/snk)**. Check the `.github/workflows/snake.yml` configuration below to set it up!*
