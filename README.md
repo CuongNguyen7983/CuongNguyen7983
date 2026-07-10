@@ -90,8 +90,8 @@ I am a passionate software developer who loves building robust applications and 
 ### 📊 GitHub Stats & Performance
 
 <p align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=CuongNguyen7983&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true" alt="CuongNguyen7983's GitHub Stats" />
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=CuongNguyen7983&layout=compact&theme=tokyonight" alt="CuongNguyen7983's Top Languages" />
+  <img height="180em" src="https://github-stats-extended.vercel.app/api?username=CuongNguyen7983&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true" alt="CuongNguyen7983's GitHub Stats" />
+  <img height="180em" src="https://github-stats-extended.vercel.app/api/top-langs/?username=CuongNguyen7983&layout=compact&theme=tokyonight" alt="CuongNguyen7983's Top Languages" />
 </p>
 
 <p align="center">
